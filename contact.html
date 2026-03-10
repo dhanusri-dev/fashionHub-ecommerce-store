@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>   
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+   <section id="header">
+
+    <a href="#"><img src="./images/logo.png" alt="logo" class="logo"></a>
+
+    <div>
+        <ul id="navbar">
+       <li> <button onclick="navigate('index.html')">Home</button></li>
+       <li> <button onclick="navigate('shop.html')">Shop</button></li>  
+       <li> <button onclick="navigate('blog.html')">Blog</button></li>
+       <li> <button onclick="navigate('about.html')">About</button></li>
+       <li> <button class="active" onclick="navigate('contact.html')">Contact</button></li>
+       <li class="lg-bag"> <button onclick="navigate('cart.html')"><i class="fa-solid fa-bag-shopping"></i></button></li>
+       <button id="close"><i class="fa-solid fa-circle-xmark"></i></button>
+        </ul>
+    </div>
+    <div id="mobile"> 
+        <button onclick="navigate('cart.html')"><i class="fa-solid fa-bag-shopping"></i></button>
+        <i id="bar" class="fas fa-outdent"></i>
+    </div>
+   </section> 
+ 
+   <section class="contact-header">
+   
+     <h2>#let's_talk</h2>
+   
+     <p>Leave a message ,we love to hear from you!</p>
+    
+   </section>
+
+   <section id="contact-details" class="section-p1">
+     <div class="details">
+        <span>GET IN TOUCH</span>
+        <h2>Visit one of our agency locstions or contact us today</h2>
+        <h3>Head office</h3>
+        <div>
+            <li><i class="fa-regular fa-map"></i>
+               <p>56 Glassford Street Glasgow G1 1UL New York</p>
+            </li>
+            <li><i class="fa-regular fa-envelope"></i>
+            <p> contact@example.com</p>
+            </li>
+            <li><i class="fa-solid fa-phone"></i>
+            <p>contact@example.com</p>
+            </li>
+            <li><i class="fa-regular fa-clock"></i>
+             <p>Monday to Saturday: 9.00am to 16.00pm</p>
+            </li>
+        </div>
+     </div>
+     <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2469.68721645465!2d-1.2570981880719743!3d51.757042871753804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876c6a9ef8c485b%3A0xd2ff1883a001afed!2sUniversity%20of%20Oxford!5e0!3m2!1sen!2sin!4v1772515381727!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     </div>
+   </section>
+
+   <section id="form-details">
+    <form id="contactForm">
+
+<span>LEAVE A MESSAGE</span>
+<h2>We love to hear from you</h2>
+
+<input id="name" type="text" placeholder="Your Name">
+
+<input id="email" type="text" placeholder="Your Email">
+
+<input id="subject" type="text" placeholder="Subject">
+
+<textarea id="message" cols="30" rows="10" placeholder="Your Message"></textarea>
+
+<button type="submit" class="normal">Submit</button>
+
+</form>
+    <div class="people">
+        <div>
+            <img src="https://i.pinimg.com/736x/cf/40/94/cf40942cf13b735c234476d9d2f61927.jpg" alt="">
+            <p><span>Marry</span> Senior Marketing Manager <br>
+            Phone: + 000 77 88 <br>
+            Email: contact@emaple.com </p>
+        </div>
+         <div>
+            <img src="https://i.pinimg.com/736x/4c/72/2c/4c722ca013f8576ed71fe22dcc7fcc49.jpg" alt="">
+            <p><span>John doe</span> Senior Marketing Manager <br>
+            Phone: + 000 77 88 <br>
+            Email: contact@emaple.com </p>
+        </div>
+
+         <div>
+            <img src="https://i.pinimg.com/736x/db/41/6a/db416a114bcfc02fc9e93698137772b8.jpg" alt="">
+            <p><span>Emma stone</span> Senior Marketing Manager <br>
+            Phone: + 000 77 88 <br>
+            Email: contact@emaple.com </p>
+        </div>
+    </div>
+   </section>
+
+
+
+
+   <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+         <h4>Sign Up For Newsletter</h4>
+         <p>Get E-mail updates about our latest shop and <span>special offers</span></p>
+      </div>
+      <div class="form">
+         <input type="text" placeholder="Your email address">
+         <button class="normal">Sign Up</button>
+      </div>
+
+   </section>
+   
+   
+   
+   <footer class="section-p1">
+      <div class="col">
+         <img  class="logo" src="./images/logo.png" alt="logo">
+         <h4>Contact</h4>
+         <p><strong>Address:</strong> 562 Wellignton Road,Street 32,San Fransico</p>
+         <p><strong>Phone:</strong> +01 2222 365 /(+91) 01 2345 7678</p>
+         <p><strong>Hours:</strong>10:00 - 18.00,Mon - Sat </p>
+          
+      </div>
+         <div class="follow">
+         <h4>Follow</h4>
+         <div class="icons">
+             <i class="fa-brands fa-facebook"></i>
+             <i class="fa-brands fa-twitter"></i>
+             <i class="fa-brands fa-instagram"></i>
+             <i class="fa-brands fa-pinterest"></i>
+             <i class="fa-brands fa-youtube"></i>
+         </div>
+      </div>   
+ 
+      <div class="col">
+         <h4>About</h4>
+         <a href="#">About Us</a>
+         <a href="#">Delivery Information</a>
+         <a href="#">Privacy & Policy</a>
+         <a href="#">Terms & Conditions</a>
+         <a href="#">Contact Us</a>
+         
+      </div>
+        <div class="col">
+         <h4>My Account</h4>
+         <a href="#">Sign In </a>
+         <a href="#">View Cart</a>
+         <a href="#">My Wishlist</a>
+         <a href="#">Track my Order</a>
+         <a href="#">Help</a>
+         
+      </div>
+      <div class="col install">
+              <h4>Install App</h4>
+              <p>From App Store or Google Playstore</p>
+              <div class="row">
+                   <img src="./images/apple.png" alt="apple">
+                   <img src="./images/google.jpg" alt="google">
+              </div>
+                <p>Secured Payment Gateways</p>
+                <img class="pay" src="./images/payment.png" alt="payment">
+      </div>
+      <div class="copywrite">
+         <p>@ 2025, Dhanu etc - HTML CSS E-Commerce Template</p>
+      </div>
+   </footer>
+
+   
+    <script src="./index.js"></script>
+</body>
+</html>
